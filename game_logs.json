@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2025-07-31T14:40:52.080Z",
+    "userChoice": "решка",
+    "correctAnswer": "орёл",
+    "result": "lose"
+  },
+  {
+    "timestamp": "2025-07-31T14:42:04.462Z",
+    "userChoice": "решка",
+    "correctAnswer": "орёл",
+    "result": "lose"
+  },
+  {
+    "timestamp": "2025-07-31T14:42:29.238Z",
+    "userChoice": "орёл",
+    "correctAnswer": "орёл",
+    "result": "win"
+  },
+  {
+    "timestamp": "2025-07-31T14:43:05.292Z",
+    "userChoice": "решка",
+    "correctAnswer": "решка",
+    "result": "win"
+  },
+  {
+    "timestamp": "2025-07-31T14:47:23.594Z",
+    "userChoice": "решка",
+    "correctAnswer": "решка",
+    "result": "win"
+  }
+]
